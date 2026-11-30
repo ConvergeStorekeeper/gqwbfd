@@ -1,0 +1,4 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+pywebview>=6.0        # web interface (falls back to the classic Tkinter UI if missing)
+# Everything else is Python standard library (tkinter, sqlite3).
+# Build only: pyinstaller
